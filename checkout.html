@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">🛍️ <span>ShopEase</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="login.html" class="login-link">👤 Login</a>
+            <a href="cart.html" class="cart-button">🛒 Cart</a>
+        </div>
+    </header>
+
+    <!-- CHECKOUT -->
+    <main class="checkout-page">
+
+        <div class="checkout-header">
+            <p class="section-label">SECURE CHECKOUT</p>
+            <h1>Complete Your <span>Order</span></h1>
+            <p>Just a few more details before your order is placed!</p>
+        </div>
+
+        <div class="checkout-layout">
+
+            <!-- CUSTOMER DETAILS -->
+            <section class="checkout-form-card">
+
+                <h2>📦 Delivery Information</h2>
+
+                <form id="checkout-form">
+
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="customer-name"
+                            placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="customer-email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="customer-phone"
+                            placeholder="10-digit mobile number"
+                            pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>House / Street Address</label>
+                        <textarea id="customer-address"
+                            placeholder="Enter your complete delivery address"
+                            required></textarea>
+                    </div>
+
+                    <div class="checkout-two-columns">
+
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" id="customer-city"
+                                placeholder="City" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>PIN Code</label>
+                            <input type="text" id="customer-pincode"
+                                placeholder="6-digit PIN"
+                                pattern="[0-9]{6}"
+                                maxlength="6" required>
+                        </div>
+
+                    </div>
+
+                    <h2>💳 Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment"
+                            value="Cash on Delivery" checked>
+                        <span>
+                            <strong>Cash on Delivery</strong>
+                            <small>Pay when your order arrives.</small>
+                        </span>
+                    </label>
+
+                    <button type="submit" class="checkout-place-btn">
+                        Place Order →
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- ORDER SUMMARY -->
+            <aside class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-summary-line">
+                    <span>Subtotal</span>
+                    <strong id="checkout-subtotal">₹0</strong>
+                </div>
+
+                <div class="checkout-summary-line">
+                    <span>Delivery</span>
+                    <strong id="checkout-delivery">FREE</strong>
+                </div>
+
+                <div class="checkout-summary-line">
+                    <span>Discount</span>
+                    <strong id="checkout-discount">₹0</strong>
+                </div>
+
+                <hr>
+
+                <div class="checkout-summary-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">₹0</strong>
+                </div>
+
+                <p class="checkout-security">
+                    🔒 Your order details are protected.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2026 ShopEase. All Rights Reserved.</p>
+            <p>Made with ❤️ for online shopping</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
